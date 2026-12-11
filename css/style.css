@@ -22,22 +22,479 @@
 /*******************************************/
 
 body {
-  display: flex;
-  flex-direction: column;
+  
 }
 
+button {
+  cursor: pointer;
+}
 
-/******************************************
+/* Header && Footer : color */
+
+/********************** ********************
 /* LAYOUT
 /*******************************************/
-header {
+header, footer {
+  color: #F3EEE7;
+}
 
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: #0B1726;
+  height: 6rem;
+  width: 100%;
+  @media (max-width: 1100px) {
+    height: 3rem;
+  }
+}
+header > nav {
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+header > nav > ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+header > nav > ul > li {
+  border: solid 3px #C9B79B;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  flex: 1;
+  list-style-type: none;
+  font-size: 2.5em;
+  cursor: pointer;
+  @media (max-width: 1100px) {
+    font-size: 0.9rem;
+  }
 }
 
 footer {
-
+  background-color: #0B1726;
+  height: 14rem;
+  width: 100%;
 }
+
+
+
+                /* -------< Section 1 >------- */
+
+main.hero {
+  display: flex;
+  color: #E8E9E8;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: #101F32;
+  height: 40rem;
+  width: 100%;
+  text-align: center;
+  @media (max-width: 1100px) {
+    flex-direction: column;
+    height: 54rem;
+    padding: 1.5rem 0;
+  }
+}
+
+.hero > div {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 40%;
+  @media (max-width: 1100px) {
+    height: 50%;
+    width: 100%;
+  }
+}
+.hero > .heroLeft {
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+}
+.hero > .heroLeft > h1 {
+  width: 85%;
+  line-height: 1.5;
+  font-size: xx-large;
+  padding: 0;
+  margin: 0;
+  @media (max-width: 1100px) {
+    font-size: 1.5em;
+    line-height: 1.5;
+    width: 80%;
+  }
+}
+.hero > .heroLeft > p {
+  font-size: x-large;
+  line-height: 1.5;
+  width: 90%;
+  @media (max-width: 1100px) {
+    font-size: 1em;
+    width: 95%;
+  }
+}
+.hero > .heroLeft > span {
+  font-size: large;
+  @media (max-width: 1100px) {
+    font-size: small;
+  }
+}
+.hero > .heroLeft > .buttonWrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 15%;
+  width: 70%;
+}
+.hero > .heroLeft > .buttonWrapper > button {
+  background-color: #C9B79B;
+  height: 3em;
+  width: 6em;
+  margin: 0;
+  font-size: 1.5em;
+  @media (max-width: 1000px) {
+    height: 2.8em;
+    width: 4em;
+    font-size: 1.2em;
+  }
+}
+.hero > .heroRight {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.hero > .heroRight > div {
+  border: solid 10px #C9B79B;
+  height: 100%;
+  width: auto;
+}
+.hero > .heroRight > div > img {
+  height: 100%;
+}
+
+
+                /* -------< Section 2 >------- */
+
+section.projects {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  background-color: #F3EEE7;
+  height: 35rem;
+  width: 100%;
+  @media (max-width: 1100px) {
+    height: 52rem;
+    width: 100%;
+  }
+}
+.projects > .projectTop {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  height: 30%;
+  width: 100%;
+  padding: 2px;
+  text-align: center;
+  @media (max-width: 1100px) {
+    height: 15%;
+    width: 100%;
+    padding: 0;
+  }
+}
+.projects > .projectTop > h2 {
+  font-size: 2.5rem;
+  line-height: 1;
+  padding: 0;
+  margin: 0;
+  @media (max-width: 1100px) {
+    font-size: 2.3em;
+  }
+}
+.projects > .projectTop > p {
+  font-size: 1.5rem;
+  padding: 0;
+  margin: 0;
+  @media (max-width: 1100px) {
+    font-size: 1.2rem;
+    width: 90%;
+  }
+}
+.projects > .projectWrapper {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  height: 70%;
+  width: 100%;
+  @media (max-width: 1100px) {
+    flex-direction: column;
+    height: 85%;
+    width: 100%;
+  }
+}
+.projects > .projectWrapper > .project {
+  border: solid 5px #101F32;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  height: 95%;
+  width: 26em;
+  padding: 0;
+  margin: 0;
+  @media (max-width: 1100px) {
+    height: 30%;
+    width: 60%;
+  }
+}
+.projects > .projectWrapper > .project > .imgContainer {
+  border: solid 2px #101F32;
+  background-color: #E8E9E8;
+  height: 40%;
+  width: 80%;
+  padding: 0;
+  margin: 0;
+  @media (max-width: 1100px) {
+    height: 60%;
+    width: 100%;
+  }
+}
+
+/* main.hero + .projects > .projectWrapper > project > imgContainer > img.class = here */
+
+.projects > .projectWrapper > .project > h3 {
+  font-size: xx-large;
+  line-height: 1;
+  padding: 0;
+  margin: 0;
+  @media (max-width: 1100px) {
+    padding: 0;
+    font-size: x-large;
+  }
+}
+.projects > .projectWrapper > .project > span {
+  font-size: large;
+  padding: 0;
+  margin: 0;
+  @media (max-width: 1100px) {
+    font-size: small;
+  }
+}
+
+.projects > .projectWrapper > .project > p {
+  font-size: x-large;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+  width: 80%;
+  @media (max-width: 1100px) {
+    font-size: large;
+    width: 90%;
+  }
+}
+
+                /* -------< Section 3 >------- */
+
+/* 
+.aboutMe {
+  background-color: #101F32;
+  color: #E8E9E8;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  height: 25rem;
+  width: 100%;
+  padding: 25px 0;
+  @media (max-width: 1000px) {
+    align-items: flex-start;
+    padding: 0 5px;
+  }
+}
+
+.aboutMe > h2 {
+  font-size: xx-large;
+  margin: 0;
+  padding: 0;
+}
+
+.aboutMe > p {
+  font-size: x-large;
+  width: 75%;
+  padding: 0;
+  margin: 0;
+  @media (max-width: 1000px) {
+    font-size: 1.2em;
+  }
+}
+
+.aboutMe h3 {
+  font-size: xx-large;
+  padding: 0;
+  margin: 0;
+}
+
+.aboutMe .buttonWrapper{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 15%;
+  width: 40%;
+  padding: 0;
+  margin: 0;
+}
+
+.aboutMe .buttonWrapper > button {
+  background-color: #C9B79B;
+  height: 3em;
+  width: 6em;
+  margin: 0 23.8px;
+} */
+
+section.technicalSkills {
+  border: solid 2px orange;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 45rem;
+  width: 100%;
+}
+
+section.technicalSkills > h2 {
+  font-size: xx-large;
+}
+
+section.technicalSkills > div.skillsWrapper {
+  border: solid 2px orange;
+  display: flex;
+  flex-direction: row;
+  height: 20%;
+  width: 100%;
+  padding: 5px;
+}
+
+section.technicalSkills > div.skillsWrapper > section {
+  border: solid 2px green;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex: 1;
+  padding: 4px;
+}
+
+section.technicalSkills > div.skillsWrapper > section > h3 {
+  font-size: x-large;
+  padding: 0;
+  margin: 0 5em;
+}
+
+section.technicalSkills > div.skillsWrapper > section > span {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  margin: 0 5em;
+  font-size: larger;
+}
+
+section.technicalSkills > div.tech {
+  border: solid 2px purple;
+  display: flex;
+  flex-direction: column;
+  height: 70%;
+  width: 100%;
+  padding: 5px;
+}
+
+section.technicalSkills > div.tech > section {
+  border: solid 2px black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 25%;
+  width: 100%;
+}
+
+section.technicalSkills > div.tech > section > h3 {
+  font-size: x-large;
+  padding: 0;
+  margin: 0 5em;
+}
+
+section.technicalSkills > div.tech > section > div {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  height: 50%;
+  width: 100%;
+}
+
+section.technicalSkills > div.tech > section > div > span {
+  font-size: large;
+  padding: 0;
+  margin: 0 5em;
+}
+
+section.experience {
+  border: solid 2px red;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 20rem;
+  width: 100%;
+  padding: 5px 0;
+}
+
+section.experience > h2 {
+  font-size: xx-large;
+  padding: 0;
+  margin: 0;
+}
+
+section.experience > div {
+  border: solid 2px black;
+  display: flex;
+  flex-direction: row;
+  height: 30%;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+section.experience > div > span {
+  font-size: x-large;
+  padding: 0;
+  margin: 0;
+}
+
 
 /******************************************
 /* ADDITIONAL STYLES
 /*******************************************/
+
+/* 
+Muted Copper | #B45E35 | Button
+Deep Midnight | #0B1726 | Header / Footer
+Midnight Navy | #101F32 | Hero
+Champagne | #C9B79B | Projects, Lighter-Text, border
+Warm Ivory | #F3EEE7 | Projects, Lighter-Text 
+*/
