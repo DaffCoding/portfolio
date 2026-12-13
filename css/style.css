@@ -312,81 +312,24 @@ section.projects {
   }
 }
 
-                /* -------< Section 3 >------- */
-
-/* 
-.aboutMe {
-  background-color: #101F32;
-  color: #E8E9E8;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  text-align: center;
-  height: 25rem;
-  width: 100%;
-  padding: 25px 0;
-  @media (max-width: 1000px) {
-    align-items: flex-start;
-    padding: 0 5px;
-  }
-}
-
-.aboutMe > h2 {
-  font-size: xx-large;
-  margin: 0;
-  padding: 0;
-}
-
-.aboutMe > p {
-  font-size: x-large;
-  width: 75%;
-  padding: 0;
-  margin: 0;
-  @media (max-width: 1000px) {
-    font-size: 1.2em;
-  }
-}
-
-.aboutMe h3 {
-  font-size: xx-large;
-  padding: 0;
-  margin: 0;
-}
-
-.aboutMe .buttonWrapper{
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  height: 15%;
-  width: 40%;
-  padding: 0;
-  margin: 0;
-}
-
-.aboutMe .buttonWrapper > button {
-  background-color: #C9B79B;
-  height: 3em;
-  width: 6em;
-  margin: 0 23.8px;
-} */
-
-section.technicalSkills {
+.technicalSkills {
   border: solid 2px orange;
+  background-color: #F3EEE7;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   height: 45rem;
   width: 100%;
+  padding: 1em;
 }
 
-section.technicalSkills > h2 {
-  font-size: xx-large;
+.technicalSkills > h2 {
+  font-size: xxx-large;
 }
 
-section.technicalSkills > div.skillsWrapper {
-  border: solid 2px orange;
+.technicalSkills > div.skillsWrapper {
+  border: solid 2px black;
+  background-color: #C9B79B;
   display: flex;
   flex-direction: row;
   height: 20%;
@@ -394,56 +337,60 @@ section.technicalSkills > div.skillsWrapper {
   padding: 5px;
 }
 
-section.technicalSkills > div.skillsWrapper > section {
-  border: solid 2px green;
+.technicalSkills > div.skillsWrapper > section {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   justify-content: space-around;
-  align-items: flex-start;
-  flex: 1;
+  flex-wrap: wrap;
+  height: 45%;
+  width: 45%;
   padding: 4px;
 }
 
-section.technicalSkills > div.skillsWrapper > section > h3 {
-  font-size: x-large;
-  padding: 0;
+.technicalSkills > div.skillsWrapper > section > h3 {
+  background-color: #C9B79B;
+  font-size: xx-large;
+  padding: 2px;
   margin: 0 5em;
 }
 
-section.technicalSkills > div.skillsWrapper > section > span {
+.technicalSkills > div.skillsWrapper > section > span {
   display: flex;
   flex-direction: row;
   justify-content: flex-start;
   align-items: center;
   margin: 0 5em;
-  font-size: larger;
+  font-size: x-large;
 }
 
-section.technicalSkills > div.tech {
-  border: solid 2px purple;
+.technicalSkills > div.tech {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
   height: 70%;
   width: 100%;
-  padding: 5px;
+  padding: 10px;
 }
 
-section.technicalSkills > div.tech > section {
+.technicalSkills > div.tech > section {
   border: solid 2px black;
   display: flex;
-  flex-direction: column;
-  justify-content: space-around;
-  height: 25%;
-  width: 100%;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  height: 46%;
+  width: 46%;
 }
 
-section.technicalSkills > div.tech > section > h3 {
-  font-size: x-large;
+.technicalSkills > div.tech > section > h3 {
+  font-size: xx-large;
   padding: 0;
   margin: 0 5em;
 }
 
-section.technicalSkills > div.tech > section > div {
+.technicalSkills > div.tech > section > div {
+  background-color: #C9B79B;
   display: flex;
   flex-direction: row;
   justify-content: flex-start;
@@ -452,45 +399,39 @@ section.technicalSkills > div.tech > section > div {
   width: 100%;
 }
 
-section.technicalSkills > div.tech > section > div > span {
-  font-size: large;
+.technicalSkills > div.tech > section > div > span {
+  font-size: x-large;
   padding: 0;
   margin: 0 5em;
 }
 
-section.experience {
+footer {
   border: solid 2px red;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: space-around;
   align-items: center;
-  height: 20rem;
+  height: 15rem;
   width: 100%;
   padding: 5px 0;
 }
 
-section.experience > h2 {
-  font-size: xx-large;
+footer > h2 {
+  font-size: xxx-large;
   padding: 0;
   margin: 0;
 }
 
-section.experience > div {
-  border: solid 2px black;
+ footer > ul {
   display: flex;
   flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
   height: 30%;
-  width: 100%;
+  width: 30%;
   padding: 0;
   margin: 0;
 }
-
-section.experience > div > span {
-  font-size: x-large;
-  padding: 0;
-  margin: 0;
-}
-
 
 /******************************************
 /* ADDITIONAL STYLES
