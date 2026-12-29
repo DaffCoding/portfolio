@@ -1,173 +1,443 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-	<head>
-  	<meta charset="utf-8">
-  	<meta name="training room" content="the room you're training in">
-  	<meta name="keywords" content="one, two, three">
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		
-		<title>PortFolio V2</title>
-
-		<!-- external CSS link -->
-		<link rel="stylesheet" href="css/normalize.css">
-		<link rel="stylesheet" href="css/style.css">
-	</head>
-	<body>
-    <header>
-      <nav>
-        <ul>
-          <li>Home</li>
-          <li>Projects</li>
-          <li>About</li>
-          <li>Experience</li>
-          <li>Contact</li>
-        </ul>
-      </nav>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mario Garcia — Boston-area front-end developer focused on accessible, human-centered web experiences. Explore selected projects, technical skills and professional experience.">
+    <meta name="theme-color" content="#0B1726">
+    <title>Mario Garcia | Front-End Developer</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-illustrations.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header" id="home">
+      <div class="container header-inner">
+        <a class="wordmark" href="#home" aria-label="Mario Garcia — home"><span class="monogram" aria-hidden="true">MG</span><span>MARIO GARCIA<span class="wordmark-dot">.</span></span></a>
+        <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" hidden><span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span> Menu</button>
+        <nav id="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a class="nav-contact" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-    
-    <main class='hero'>
-      <div class='heroLeft'>
-        <span>WEB DEVELOPER · ACCESSIBILITY-FOCUSED</span>
-        <h1>"Building with Empathy, Developing with Purpose"</h1>
-        <p>Hey, I'm Mario 🔆 My journey began with helping people navigate  difficult moments in healthcare. Now, I bring that same empathy, 
-          patience, and problem-solving mindset into development, to build so that the next person can breathe easier.</p>
-        <span>"If it helps someone, why not?"</span>
-        <div class='buttonWrapper'>
-          <button class="contactButton" type="button" name="button">Contact me</button>
+    <main id="main-content" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow light-eyebrow">Front-end developer · Boston, MA</p>
+            <h1 id="hero-title">Build with empathy.<br><span>Develop with purpose.</span></h1>
+            <p class="hero-intro">Hey, I’m Mario. I bring the empathy, patience and problem-solving mindset I developed in healthcare to building accessible, meaningful web experiences.</p>
+            <div class="button-group">
+              <a class="button button-gold" href="#projects">Explore my work</a>
+              <a class="button button-outline" href="#contact">Get in touch</a>
+            </div>
+            <p class="hero-note"><span aria-hidden="true"></span> Learning, creating and growing through every project.</p>
+          </div>
+          <figure class="portrait">
+            <div class="portrait-frame">
+              <img src="assets/images/mario-portrait.webp" alt="Portrait of Mario Garcia wearing a navy suit and orange tie" width="800" height="1200" fetchpriority="high">
+            </div>
+            <figcaption><span>Mario Garcia</span><span>DaffCoding</span></figcaption>
+          </figure>
         </div>
-      </div>
-      
-      <div class='heroRight'>
-        <div>
-          <img src="assets/images/heroimage.jpg" alt="image of Mario"> <!-- <img src="assets/imgs/2Main.jpg" alt="image of Mario"> -->
+      </section>
+      <section class="discipline-strip" aria-label="Development focus">
+        <ul class="container focus-list">
+          <li>Semantic HTML</li>
+          <li>Responsive design</li>
+          <li>JavaScript</li>
+          <li>Accessibility</li>
+          <li>Human-centered UX</li>
+        </ul>
+      </section>
+      <section class="section projects" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="eyebrow">Selected work</p>
+              <h2 id="projects-title">Building, learning,<br>and making things better.</h2>
+            </div>
+            <p>Each project is an opportunity to turn what I’m learning into something useful. Explore the problems, technologies and decisions behind my work.</p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <figure class="project-visual visual-pomo" aria-label="Illustrative productivity timer graphic">
+                <div class="project-artwork">
+                  <div class="mock-timer" aria-hidden="true">
+                    <div class="mock-top">
+                      <span>PomoDaff</span>
+                      <span>FOCUS</span>
+                    </div>
+                    <div class="timer-dial">
+                      <span>25:00</span>
+                      <small>Focus session</small>
+                    </div>
+                    <div class="mock-controls">
+                      <span>Start</span>
+                      <span>Reset</span>
+                    </div>
+                  </div>
+                </div>
+                <figcaption>Project illustration</figcaption>
+              </figure>
+              <div class="project-copy">
+                <div class="project-meta">
+                  <span>Web application</span>
+                  <span>In development</span>
+                </div>
+                <h3>PomoDaff</h3>
+                <p>A Pomodoro-inspired application designed to help users organize focus and study sessions.</p>
+                <ul class="tag-list" aria-label="Technologies">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+                <a class="text-link" href="https://github.com/DaffCoding/PomoDaff">View PomoDaff source</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <figure class="project-visual visual-push" aria-label="Illustrative responsive website layout graphic">
+                <div class="project-artwork">
+                  <div class="mock-desktop" aria-hidden="true">
+                    <div class="mock-browser">
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                    </div>
+                    <div class="mock-layout">
+                      <div>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <b></b>
+                      </div>
+                      <div class="mock-block"></div>
+                    </div>
+                    <div class="mock-row">
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                    </div>
+                  </div>
+                  <div class="mock-phone" aria-hidden="true">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+                <figcaption>Project illustration</figcaption>
+              </figure>
+              <div class="project-copy">
+                <div class="project-meta">
+                  <span>Front-end layout</span>
+                  <span>In development</span>
+                </div>
+                <h3>Pushwork Layout</h3>
+                <p>A responsive layout exercise translating visual requirements into structured, maintainable HTML and CSS.</p>
+                <ul class="tag-list" aria-label="Technologies">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>Flexbox</li>
+                </ul>
+                <a class="text-link" href="https://github.com/DaffCoding/Pushwork-Layout">View Pushwork source</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <figure class="project-visual visual-barber" aria-label="Illustrative barber studio website and booking concept">
+                <div class="project-artwork">
+                  <div class="mock-business" aria-hidden="true">
+                    <div class="business-brand">DOCTOR<span>BARBER STUDIO</span></div>
+                    <div class="business-line"></div>
+                    <div class="business-message">Your next<br>appointment.</div>
+                    <div class="business-button">BOOKING</div>
+                  </div>
+                  <div class="mock-calendar" aria-hidden="true">
+                    <strong>Appointments</strong>
+                    <div class="calendar-grid">
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                    </div>
+                    <span>Choose a time</span>
+                  </div>
+                </div>
+                <figcaption>Project illustration</figcaption>
+              </figure>
+              <div class="project-copy">
+                <div class="project-meta">
+                  <span>Freelance web project</span>
+                  <span>Client work</span>
+                </div>
+                <h3>Doctor Barber Studio</h3>
+                <p>Supporting a local business through website development, booking integration and online presence management.</p>
+                <ul class="tag-list" aria-label="Project focus">
+                  <li>Website development</li>
+                  <li>Booking flows</li>
+                  <li>Client communication</li>
+                </ul>
+                <a class="text-link" href="#experience">Explore my client experience</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <figure class="project-visual visual-portfolio" aria-label="Illustrative portfolio website layout graphic">
+                <div class="project-artwork">
+                  <div class="mock-portfolio" aria-hidden="true">
+                    <div class="mock-portfolio-top">
+                      <span>MG.</span>
+                      <span>WORK   ABOUT</span>
+                    </div>
+                    <div class="mock-portfolio-hero">
+                      <div>
+                        <strong>Build with<br>empathy.</strong>
+                        <b></b>
+                      </div>
+                      <img src="assets/images/mario-portrait.webp" alt="" width="800" height="1200" loading="lazy">
+                    </div>
+                    <div class="mock-portfolio-bottom">
+                      <div></div>
+                      <div></div>
+                      <div></div>
+                    </div>
+                  </div>
+                </div>
+                <figcaption>Project illustration</figcaption>
+              </figure>
+              <div class="project-copy">
+                <div class="project-meta">
+                  <span>Personal portfolio</span>
+                  <span>In development</span>
+                </div>
+                <h3>Portfolio V2</h3>
+                <p>My accessibility-minded portfolio, developed through a personal engineering playbook and intentional design decisions.</p>
+                <ul class="tag-list" aria-label="Technologies">
+                  <li>Semantic HTML</li>
+                  <li>CSS</li>
+                  <li>Git</li>
+                </ul>
+                <a class="text-link" href="https://github.com/DaffCoding/portfolio">View portfolio source</a>
+              </div>
+            </article>
+          </div>
+          <div class="section-action">
+            <a class="button button-dark" href="https://github.com/DaffCoding">Explore more on GitHub</a>
+          </div>
         </div>
-      </div>
+      </section>
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="container about-layout">
+          <div class="story-panel">
+            <p class="eyebrow light-eyebrow">My guiding principle</p>
+            <blockquote>“Build technology that helps the next person breathe a little easier.”</blockquote>
+            <p class="story-panel-credit">Mario Garcia</p>
+            <span class="story-decoration" aria-hidden="true">MG</span>
+          </div>
+          <div class="section-copy">
+            <p class="eyebrow">My journey</p>
+            <h2 id="about-title">From healthcare to software engineering.</h2>
+            <p>My journey began with a desire to help people navigate difficult moments. Through healthcare operations and customer service, I’ve learned the importance of empathy, reliability, clear communication and thoughtful problem-solving.</p>
+            <p>Today, I bring those values into web development. I’m focused on building accessible, maintainable applications while strengthening my technical skills and understanding with every project.</p>
+            <a class="button button-dark" href="#experience">Explore my experience</a>
+          </div>
+        </div>
+      </section>
+      <section class="section approach" aria-labelledby="approach-title">
+        <div class="container">
+          <div class="section-heading centered">
+            <p class="eyebrow">My development approach</p>
+            <h2 id="approach-title">How I approach a problem.</h2>
+            <p>Thoughtful implementation starts long before writing the first line of code.</p>
+          </div>
+          <ol class="process-grid">
+            <li>
+              <span class="process-number" aria-hidden="true">01</span>
+              <h3>Understand</h3>
+              <p>Identify the people, their needs, the objective and the real constraints.</p>
+            </li>
+            <li>
+              <span class="process-number" aria-hidden="true">02</span>
+              <h3>Design &amp; build</h3>
+              <p>Plan semantics and structure, then build focused, maintainable solutions.</p>
+            </li>
+            <li>
+              <span class="process-number" aria-hidden="true">03</span>
+              <h3>Validate &amp; grow</h3>
+              <p>Test, reflect, document decisions and improve based on evidence.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="skills" id="skills" aria-labelledby="skills-title">
+        <div class="container skill-intro">
+          <p class="eyebrow">My technical foundation</p>
+          <h2 id="skills-title">Skills &amp; technologies.</h2>
+          <p>Tools I use, concepts I practice and areas I’m actively exploring.</p>
+        </div>
+        <div class="skill-band">
+          <div class="container">
+            <div class="skill-grid">
+              <article class="skill-card">
+                <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+                <h3>Front-end development</h3>
+                <ul>
+                  <li>HTML5 &amp; semantic markup</li>
+                  <li>CSS &amp; JavaScript</li>
+                  <li>DOM manipulation</li>
+                  <li>Event handling</li>
+                </ul>
+              </article>
+              <article class="skill-card">
+                <span class="skill-icon" aria-hidden="true">Aa</span>
+                <h3>Responsive &amp; accessible design</h3>
+                <ul>
+                  <li>Flexbox &amp; media queries</li>
+                  <li>Responsive layouts</li>
+                  <li>Accessibility fundamentals</li>
+                  <li>Keyboard navigation</li>
+                </ul>
+              </article>
+              <article class="skill-card">
+                <span class="skill-icon" aria-hidden="true">git</span>
+                <h3>Development workflow</h3>
+                <ul>
+                  <li>Git &amp; GitHub</li>
+                  <li>VS Code &amp; CodePen</li>
+                  <li>Linux / Ubuntu</li>
+                  <li>AI-assisted code review</li>
+                </ul>
+              </article>
+              <article class="skill-card">
+                <span class="skill-icon" aria-hidden="true">www</span>
+                <h3>Web platforms</h3>
+                <ul>
+                  <li>WordPress</li>
+                  <li>Hostinger</li>
+                  <li>Netlify</li>
+                  <li>Website maintenance</li>
+                </ul>
+              </article>
+            </div>
+            <div class="learning">
+              <div>
+                <h3>Currently exploring</h3>
+                <p>Continuing to strengthen my skills beyond my current foundations.</p>
+              </div>
+              <ul class="learning-list">
+                <li>TypeScript</li>
+                <li>React</li>
+                <li>REST APIs</li>
+                <li>Node.js</li>
+                <li>CSS Grid</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section experience" id="experience" aria-labelledby="experience-title">
+        <div class="container experience-layout">
+          <div class="section-copy experience-intro">
+            <p class="eyebrow">My professional journey</p>
+            <h2 id="experience-title">Experience beyond the code.</h2>
+            <p>I value clear communication, collaboration and calm, intentional problem-solving. My professional and learning experiences shape how I approach engineering today.</p>
+            <a class="button button-dark" href="https://www.linkedin.com/in/MarioGarcia-Dev/">Connect on LinkedIn</a>
+          </div>
+          <div class="experience-list">
+            <article class="experience-entry">
+              <p class="experience-type">Healthcare operations</p>
+              <h3>Administrative PER II</h3>
+              <p class="organization">Boston Children’s Hospital</p>
+              <p>Support perioperative and emergency operations, coordinate communication across teams, and prioritize operational needs in a demanding environment.</p>
+              <ul class="tag-list" aria-label="Transferable skills">
+                <li>Collaboration</li>
+                <li>Communication</li>
+                <li>Problem-solving</li>
+              </ul>
+            </article>
+            <article class="experience-entry">
+              <p class="experience-type">Freelance development</p>
+              <h3>Web Developer</h3>
+              <p class="organization">Doctor Barber Studio</p>
+              <p>Helped a local business develop its web presence and booking experience, with attention to practical client needs and maintainability.</p>
+              <ul class="tag-list" aria-label="Transferable skills">
+                <li>Client needs</li>
+                <li>Web development</li>
+                <li>Online booking</li>
+              </ul>
+            </article>
+            <article class="experience-entry">
+              <p class="experience-type">Professional development</p>
+              <h3>100Devs &amp; independent learning</h3>
+              <p class="organization">Continuous engineering practice</p>
+              <p>Build responsive layouts, study JavaScript, practice problem-solving and document meaningful engineering decisions through GitHub.</p>
+              <a class="text-link" href="https://github.com/DaffCoding/CodeWars">Explore my coding practice</a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section philosophy" id="philosophy" aria-labelledby="philosophy-title">
+        <div class="container philosophy-inner">
+          <p class="eyebrow">Engineering philosophy</p>
+          <h2 id="philosophy-title">Technology should serve people,<br>not the other way around.</h2>
+          <ul class="values-list">
+            <li>Empathy</li>
+            <li>Accessibility</li>
+            <li>Reliability</li>
+            <li>Integrity</li>
+            <li>Simplicity</li>
+            <li>Growth</li>
+          </ul>
+        </div>
+      </section>
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+          <div>
+            <p class="eyebrow light-eyebrow">Let’s connect</p>
+            <h2 id="contact-title">Let’s build something meaningful.</h2>
+            <p>Interested in collaborating, discussing opportunities or connecting?</p>
+          </div>
+          <div class="button-group">
+            <a class="button button-gold" href="mailto:DaffCoding.Mario@gmail.com">Email me</a>
+            <a class="button button-outline" href="https://www.linkedin.com/in/MarioGarcia-Dev/">LinkedIn</a>
+          </div>
+        </div>
+      </section>
     </main>
-    
-    <section class='projects'>
-      
-      <div class='projectTop'>
-        <h2>&lt;Featured Projects&gt;</h2>
-        <p>"Every project is a step forward in my journey to build something meaningful."
-        </p>
-      </div>
-      
-      <div class='projectWrapper'>
-        
-        <div class='project'>
-          <div class='imgContainer'>
-            <img src="" alt="">
-            
-          </div>
-          <h3>PomoDaff</h3>
-          <p>Pomodoro-inspired productivity timer.</p>
-          <span>HTML, CSS, JavaScript</span>
+    <footer class="site-footer">
+      <div class="container footer-layout">
+        <div>
+          <a class="wordmark footer-wordmark" href="#home" aria-label="Mario Garcia — home"><span class="monogram" aria-hidden="true">MG</span><span>MARIO GARCIA<span class="wordmark-dot">.</span></span></a>
+          <p>Boston, Massachusetts · Front-end development</p>
         </div>
-        
-        <div class='project'>
-          <div class='imgContainer'>
-            <img src="" alt="">
-          </div>
-          <h3>DaffCoding-Inn</h3>
-          <p>JRPG-Inspired Check-In & Productivity Dashboard</p>
-          <span>HTML, CSS, JavaScript</span>
-        </div>
-
-        <div class='project'>
-          <div class='imgContainer'>
-            <img src="" alt="">
-          </div>
-          <h3>Responsive Layouts</h3>
-          <p>Assignments from Agency for Responsive practice</p>
-          <span>HTML, CSS, JavaScript</span>
-        </div>
-        
+        <nav aria-label="Footer navigation">
+          <ul class="footer-links">
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="https://github.com/DaffCoding">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/MarioGarcia-Dev/">LinkedIn</a></li>
+            <li><a href="mailto:DaffCoding.Mario@gmail.com">Email</a></li>
+          </ul>
+        </nav>
       </div>
-      
-    </section>
-
-    <section class='technicalSkills'>
-
-      <h2>Front-End Development</h2>
-
-      <div class="skillsWrapper">
-        <section>
-          <h3>HTML5</h3>
-          <span>Semantic Markup</span>
-        </section>
-        <section>
-          <h3>CSS3</h3>
-          <span>Responsive Design</span>
-        </section>
-        <section>
-          <h3>JavaScript</h3>
-          <span>Interactivity & Logic</span>
-        </section>
+      <div class="container footer-bottom">
+        <p>© 2026 Mario Garcia.</p>
+        <a href="#home">Back to top</a>
       </div>
-
-      <div class="tech">
-
-        <section>
-          <h3>Responsive Design & Accessibility</h3>
-          <div>
-            <span>CSS Flexbox</span>
-            <span>Media Queries</span>
-            <span>Semantic HTML</span>
-          </div>
-        </section>
-
-        <section>
-          <h3>Development Tools & Workflow</h3>
-          <div>
-            <span>Git / GitHub</span>
-            <span>Visual Studio Code</span>
-            <span>CodePen</span>
-            <span>Linux/Ubuntu</span>
-          </div>
-        </section>
-
-        <section>
-          <h3>Web Platforms & Deployment</h3>
-          <div>
-            <span>WordPress</span>
-            <span>Netlify</span>
-            <span>Hostinger</span>
-          </div>
-        </section>
-
-        <section>
-          <h3>Currently Exploring</h3>
-          <div>
-            <span>TypeScript</span>
-            <span>React</span>
-            <span>REST APIs </span>
-          </div>
-        </section>
-
-      </div>
-
-    </section>
-    
-    <footer>
-      <h2>May I join your team?</h2>
-      <ul>
-        <li><a href="mailto:DaffCoding.Mario@gmail.com">Email Me</a></li>
-        <li><a href="https://www.linkedin.com/in/MarioGarcia-Dev/">LinkedIn</a></li>
-        <li><a href="https://github.com/DaffCoding">GitHub</a></li>
-      </ul>
     </footer>
-    
-		<script type="text/javascript" src="js/main.js"></script>
-	</body>
+  </body>
 </html>
-
-<!-- 
-
------------------------
-🧠 LAST THOUGHTS
-Working on: [Describe feature]
-Problem: [Any bug or blocker]
-Next Steps: [What to do when I return]
------------------------
-
--->
