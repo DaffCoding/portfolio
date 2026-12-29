@@ -1,0 +1,58 @@
+/* Illustrative project artwork, not screenshots or working demos. */
+.project-visual { position: relative; overflow: hidden; isolation: isolate; }
+.project-artwork { position: relative; min-height: 13.5rem; aspect-ratio: 16/9; display: grid; place-items: center; overflow: hidden; }
+/* Keep the caption separate from the illustrated interface at every width. */
+.project-visual figcaption { display: table; margin: 0 .7rem .7rem; background: rgba(11,23,38,.9); color: var(--color-white); padding: .22rem .55rem; border-radius: .2rem; font-size: .8rem; }
+.visual-pomo { background: radial-gradient(ellipse at 42% 20%,var(--color-navy),var(--color-midnight)); }
+.mock-timer { width: min(60%,15rem); min-width: 9rem; padding: .8rem; background: var(--color-ivory); border-radius: .55rem; box-shadow: 0 14px 24px #0004; color: var(--color-navy); display: grid; gap: .55rem; transform: translateY(-.45rem); }
+.mock-top { display: flex; justify-content: space-between; align-items: center; gap: .2rem; font-size: .7rem; font-weight: 800; }
+.mock-top span:last-child { font-size: .55rem; color: #73482D; }
+.timer-dial { display: grid; place-items: center; align-content: center; border: .35rem solid var(--color-champagne); border-top-color: #39556D; border-radius: 50%; aspect-ratio: 1; width: 65%; margin: auto; font-size: clamp(1rem,2vw,1.65rem); font-weight: 750; line-height: 1; }
+.timer-dial small { font-size: .58rem; font-weight: 600; line-height: 1.4; margin-top: .4rem; }
+.mock-controls { display: flex; gap: .4rem; }
+.mock-controls span { flex: 1; text-align: center; background: var(--color-navy); color: var(--color-white); font-size: .6rem; padding: .25rem; border-radius: .15rem; }
+.mock-controls span:last-child { background: #DECDB6; color: var(--color-navy); }
+.visual-push { background: var(--color-ivory); }
+.mock-desktop { width: 72%; background: #F8F9FA; border: .45rem solid #152638; border-radius: .5rem; padding: .65rem; box-shadow: 0 10px 20px #15263830; transform: translate(-.7rem,-.3rem); }
+.mock-browser { display: flex; gap: .25rem; margin-bottom: .7rem; }
+.mock-browser i { width: .3rem; height: .3rem; border-radius: 50%; background: #718295; }
+.mock-layout { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; align-items: center; }
+.mock-layout > div:first-child { display: grid; gap: .4rem; }
+.mock-layout span { height: .25rem; background: #C1CAD4; border-radius: .2rem; }
+.mock-layout span:first-child { background: #152638; width: 75%; height: .55rem; }
+.mock-layout span:nth-child(3) { width: 70%; }
+.mock-layout b { width: 45%; height: .7rem; background: #526F90; border-radius: .1rem; }
+.mock-block { background: #A8BACB; aspect-ratio: 4/3; border-radius: .2rem; }
+.mock-row { display: grid; grid-template-columns: repeat(3,1fr); gap: .4rem; margin-top: .65rem; }
+.mock-row i { height: 1.6rem; background: #DFE6ED; border-radius: .2rem; }
+.mock-phone { position: absolute; width: 17%; min-width: 3.1rem; right: 13%; bottom: 19%; background: #F8F9FA; border: .3rem solid #152638; border-radius: .45rem; padding: .35rem; display: grid; gap: .3rem; box-shadow: 0 5px 12px #15263830; }
+.mock-phone div { background: #C8D1D9; height: .26rem; border-radius: .1rem; }
+.mock-phone div:nth-child(1) { height: .4rem; width: 80%; background: #152638; }
+.mock-phone div:nth-child(2) { height: 1.8rem; }
+.mock-phone div:nth-child(4) { height: .55rem; width: 60%; background: #526F90; }
+.visual-barber { background: linear-gradient(130deg,var(--color-midnight),var(--color-navy) 64%,var(--color-champagne)); }
+.mock-business { width: 53%; background: var(--color-midnight); border: 1px solid var(--color-champagne); border-radius: .25rem; padding: 1rem; display: grid; gap: .5rem; color: var(--color-ivory); transform: translate(-1.25rem,-.45rem); box-shadow: 0 10px 24px #0005; }
+.business-brand { font-size: .65rem; letter-spacing: .18em; line-height: 1.15; font-weight: 750; color: var(--color-champagne); }
+.business-brand span { display: block; font-size: .5rem; margin-top: .2rem; }
+.business-line { height: 1px; background: var(--color-champagne); width: 35%; }
+.business-message { font-size: clamp(.9rem,2.2vw,1.4rem); line-height: 1.1; font-family: Georgia,serif; }
+.business-button { background: var(--color-champagne); color: #162333; width: fit-content; padding: .32rem .65rem; font-size: .55rem; font-weight: 750; }
+.mock-calendar { position: absolute; right: 12%; bottom: 22%; width: 32%; max-width: 9rem; padding: .7rem; background: var(--color-ivory); color: var(--color-navy); border-radius: .35rem; display: grid; gap: .5rem; box-shadow: 0 10px 18px #0004; }
+.mock-calendar strong { font-size: .64rem; }
+.calendar-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: .25rem; }
+.calendar-grid i { aspect-ratio: 1; background: #D1C2AC; border-radius: .12rem; }
+.calendar-grid i:nth-child(6) { background: var(--color-navy); }
+.mock-calendar span { font-size: .6rem; }
+.visual-portfolio { background: var(--color-champagne); }
+.mock-portfolio { width: 74%; background: var(--color-navy); border: .45rem solid var(--color-text); border-radius: .45rem; color: var(--color-ivory); box-shadow: 0 12px 20px #101F3240; transform: translateY(-.3rem); overflow: hidden; }
+.mock-portfolio-top { padding: .35rem .65rem; background: var(--color-midnight); display: flex; justify-content: space-between; font-size: .58rem; font-weight: 800; }
+.mock-portfolio-hero { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; padding: .75rem; gap: .75rem; }
+.mock-portfolio-hero strong { font-size: clamp(.85rem,2vw,1.5rem); line-height: 1.05; display: block; }
+.mock-portfolio-hero b { display: block; width: 45%; height: .4rem; background: var(--color-champagne); margin-top: .6rem; }
+.mock-portfolio-hero img { aspect-ratio: 4/4.5; object-fit: cover; object-position: center top; height: auto; border: 1px solid var(--color-champagne); }
+.mock-portfolio-bottom { display: grid; grid-template-columns: repeat(3,1fr); gap: .35rem; padding: .5rem; background: var(--color-ivory); }
+.mock-portfolio-bottom div { height: .7rem; background: #D4D9DF; }
+@media (max-width: 25rem) {
+  .project-artwork { min-height: 13rem; }
+  .mock-timer { width: 49%; min-width: 8rem; padding: .65rem; transform: translateY(-.7rem); }
+}
